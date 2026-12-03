@@ -1,6 +1,7 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,INTC,7,59.94,419.61,SELL at close — rotate out (dropped from top-N)
-SELL,RIOT,2,20.3,40.6,SELL at close — trim to 1/N equity
-SELL,ZS,1,254.08,254.08,SELL at close — rotate out (dropped from top-N)
-BUY,AMD,1,456.8,456.8,BUY at close — rotate in (new top-N)
-BUY,OKTA,2,210.04,420.08,BUY at close — rotate in (new top-N)
+SELL,CHTR,3,150.89,452.67,SELL at close — rotate out (dropped from top-N)
+SELL,RIOT,23,20.43,470.0,SELL at close — rotate out (dropped from top-N)
+SELL,SMR,126,3.93,495.19,SELL at close — rotate out (dropped from top-N)
+BUY,CRWD,1,271.6,271.6,BUY at close — rotate in (new top-N)
+BUY,INTC,7,62.99,440.9,BUY at close — rotate in (new top-N)
+BUY,ZS,1,302.85,302.85,BUY at close — rotate in (new top-N)
