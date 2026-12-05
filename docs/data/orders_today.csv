@@ -1,3 +1,3 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,CRWD,1,271.62,271.62,SELL at close — rotate out (dropped from top-N)
-BUY,SMR,128,3.91,500.48,BUY at close — rotate in (new top-N)
+SELL,INTC,7,58.51,409.57,SELL at close — rotate out (dropped from top-N)
+BUY,POET,110,4.3,473.0,BUY at close — rotate in (new top-N)
