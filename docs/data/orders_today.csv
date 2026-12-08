@@ -1,3 +1,6 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,INTC,7,58.51,409.57,SELL at close — rotate out (dropped from top-N)
-BUY,POET,110,4.3,473.0,BUY at close — rotate in (new top-N)
+SELL,POET,110,3.94,433.4,SELL at close — rotate out (dropped from top-N)
+SELL,ZS,1,273.85,273.85,SELL at close — rotate out (dropped from top-N)
+BUY,CHTR,2,160.02,320.04,BUY at close — rotate in (new top-N)
+BUY,DOCU,5,87.96,439.8,BUY at close — rotate in (new top-N)
+BUY,SMR,8,3.24,25.92,BUY at close — add to 1/N equity
