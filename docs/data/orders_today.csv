@@ -1,5 +1,5 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,OKTA,2,223.47,446.94,SELL at close — rotate out (dropped from top-N)
-SELL,SMR,136,3.22,437.92,SELL at close — rotate out (dropped from top-N)
-BUY,INTC,8,55.35,442.8,BUY at close — rotate in (new top-N)
-BUY,ZS,1,287.36,287.36,BUY at close — rotate in (new top-N)
+SELL,DOCU,5,84.32,421.6,SELL at close — rotate out (dropped from top-N)
+SELL,INTC,1,57.55,57.55,SELL at close — trim to 1/N equity
+SELL,ZS,1,275.07,275.07,SELL at close — rotate out (dropped from top-N)
+BUY,AMC,127,3.57,453.39,BUY at close — rotate in (new top-N)
