@@ -1,5 +1,7 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,DOCU,5,84.32,421.6,SELL at close — rotate out (dropped from top-N)
-SELL,INTC,1,57.55,57.55,SELL at close — trim to 1/N equity
-SELL,ZS,1,275.07,275.07,SELL at close — rotate out (dropped from top-N)
-BUY,AMC,127,3.57,453.39,BUY at close — rotate in (new top-N)
+SELL,AMC,9,3.78,34.02,SELL at close — trim to 1/N equity
+SELL,CHTR,2,174.56,349.12,SELL at close — rotate out (dropped from top-N)
+SELL,INTC,7,53.28,372.96,SELL at close — rotate out (dropped from top-N)
+BUY,LCID,150,2.97,445.5,BUY at close — rotate in (new top-N)
+BUY,PANW,1,439.12,439.12,BUY at close — rotate in (new top-N)
+BUY,SMR,160,2.78,444.8,BUY at close — rotate in (new top-N)
