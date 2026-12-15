@@ -1,3 +1,6 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,LCID,150,2.98,447.0,SELL at close — rotate out (dropped from top-N)
-BUY,POET,113,3.91,441.83,BUY at close — rotate in (new top-N)
+SELL,AMC,118,3.8,447.81,SELL at close — rotate out (dropped from top-N)
+SELL,PANW,1,438.35,438.35,SELL at close — rotate out (dropped from top-N)
+SELL,SMR,160,2.64,423.2,SELL at close — rotate out (dropped from top-N)
+BUY,INTC,8,52.0,416.0,BUY at close — rotate in (new top-N)
+BUY,ZS,1,256.62,256.62,BUY at close — rotate in (new top-N)
