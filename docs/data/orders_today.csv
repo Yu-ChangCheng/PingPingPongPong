@@ -1,8 +1,7 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,AMC,117,3.65,427.05,SELL at close — rotate out (dropped from top-N)
-SELL,AMD,1,507.18,507.18,SELL at close — rotate out (dropped from top-N)
-SELL,INTC,8,58.59,468.72,SELL at close — rotate out (dropped from top-N)
-SELL,POET,7,4.22,29.54,SELL at close — trim to 1/N equity
-BUY,ARM,2,192.6,385.2,BUY at close — rotate in (new top-N)
-BUY,SMR,178,2.68,477.04,BUY at close — rotate in (new top-N)
-BUY,WDC,1,380.03,380.03,BUY at close — rotate in (new top-N)
+SELL,ARM,2,195.25,390.5,SELL at close — rotate out (dropped from top-N)
+SELL,SMR,178,3.1,551.8,SELL at close — rotate out (dropped from top-N)
+SELL,WDC,1,365.1,365.1,SELL at close — rotate out (dropped from top-N)
+BUY,FTNT,2,189.82,379.64,BUY at close — rotate in (new top-N)
+BUY,PANW,1,487.45,487.45,BUY at close — rotate in (new top-N)
+BUY,ZS,1,284.45,284.45,BUY at close — rotate in (new top-N)
