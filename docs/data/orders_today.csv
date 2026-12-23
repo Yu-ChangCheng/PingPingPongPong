@@ -1,6 +1,3 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,PANW,1,493.26,493.26,SELL at close — rotate out (dropped from top-N)
-SELL,ZS,1,286.19,286.19,SELL at close — rotate out (dropped from top-N)
-BUY,NET,1,398.0,398.0,BUY at close — rotate in (new top-N)
-BUY,POET,7,4.08,28.56,BUY at close — add to 1/N equity
-BUY,TDOC,54,9.04,488.16,BUY at close — rotate in (new top-N)
+SELL,TDOC,54,9.04,488.16,SELL at close — rotate out (dropped from top-N)
+BUY,INTC,8,59.2,473.6,BUY at close — rotate in (new top-N)
