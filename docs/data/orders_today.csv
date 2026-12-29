@@ -1,7 +1,7 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,HPE,9,50.92,458.28,SELL at close — rotate out (dropped from top-N)
-SELL,POET,120,3.86,463.2,SELL at close — rotate out (dropped from top-N)
-SELL,SMCI,17,27.68,470.56,SELL at close — rotate out (dropped from top-N)
-BUY,AMD,1,481.1,481.1,BUY at close — rotate in (new top-N)
-BUY,MSTR,7,65.9,461.3,BUY at close — rotate in (new top-N)
-BUY,PLTR,2,208.16,416.32,BUY at close — rotate in (new top-N)
+SELL,INTC,8,58.44,467.52,SELL at close — rotate out (dropped from top-N)
+SELL,MSTR,7,63.6,445.2,SELL at close — rotate out (dropped from top-N)
+SELL,PLTR,2,206.82,413.64,SELL at close — rotate out (dropped from top-N)
+BUY,HPQ,14,32.7,457.8,BUY at close — rotate in (new top-N)
+BUY,SMR,160,3.05,488.0,BUY at close — rotate in (new top-N)
+BUY,SNAP,86,5.66,486.76,BUY at close — rotate in (new top-N)
