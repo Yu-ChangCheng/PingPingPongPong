@@ -1,7 +1,5 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,INTC,8,58.44,467.52,SELL at close — rotate out (dropped from top-N)
-SELL,MSTR,7,63.6,445.2,SELL at close — rotate out (dropped from top-N)
-SELL,PLTR,2,206.82,413.64,SELL at close — rotate out (dropped from top-N)
-BUY,HPQ,14,32.7,457.8,BUY at close — rotate in (new top-N)
-BUY,SMR,160,3.05,488.0,BUY at close — rotate in (new top-N)
-BUY,SNAP,86,5.66,486.76,BUY at close — rotate in (new top-N)
+SELL,HPQ,14,32.7,457.8,SELL at close — rotate out (dropped from top-N)
+SELL,SMR,160,3.05,488.0,SELL at close — rotate out (dropped from top-N)
+BUY,INTC,8,58.44,467.52,BUY at close — rotate in (new top-N)
+BUY,POET,130,3.75,487.5,BUY at close — rotate in (new top-N)
