@@ -1,5 +1,5 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,HPQ,14,32.7,457.8,SELL at close — rotate out (dropped from top-N)
-SELL,SMR,160,3.05,488.0,SELL at close — rotate out (dropped from top-N)
-BUY,INTC,8,58.44,467.52,BUY at close — rotate in (new top-N)
-BUY,POET,130,3.75,487.5,BUY at close — rotate in (new top-N)
+SELL,INTC,8,57.5,460.0,SELL at close — rotate out (dropped from top-N)
+SELL,SNAP,86,5.58,479.88,SELL at close — rotate out (dropped from top-N)
+BUY,OKTA,1,242.5,242.5,BUY at close — rotate in (new top-N)
+BUY,RUN,56,8.61,482.16,BUY at close — rotate in (new top-N)
