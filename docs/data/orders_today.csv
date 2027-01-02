@@ -1,5 +1,3 @@
 action,ticker,shares,limit_price,notional,rationale
-SELL,AMC,129,3.73,481.17,SELL at close — rotate out (dropped from top-N)
-SELL,RUN,56,8.34,467.04,SELL at close — rotate out (dropped from top-N)
-BUY,CRWD,1,272.1,272.1,BUY at close — rotate in (new top-N)
-BUY,ZS,1,304.39,304.39,BUY at close — rotate in (new top-N)
+SELL,CRWD,1,269.57,269.57,SELL at close — rotate out (dropped from top-N)
+BUY,INTC,8,55.52,444.16,BUY at close — rotate in (new top-N)
